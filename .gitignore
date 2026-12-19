@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+logs/pipeline.log
+config.py
